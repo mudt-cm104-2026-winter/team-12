@@ -49,3 +49,5 @@ No real names: this repository is public. -->
 - 2026-11-25: ChatGPT, used for drafting the pull request review guide and room booking requirements, checked by reading the documentation and reviewing the changes on GitHub.
 - 2026-11-25: ChatGPT, used for drafting README sections and providing GitHub workflow guidance, checked against the assignment instructions and GitHub preview.
 - 2026-11-26: ChatGPT, used to assist with implementing the booking deletion feature and updating project documentation. The feature was verified locally by adding and deleting room bookings.
+- 2026-12-10: teolfen, ChatGPT, used for drafting Stage 2 issues and organizing tasks, checked against the assessment instructions and GitHub.
+- 2026-12-10: teolfen, ChatGPT, used for creating the Dockerfile, checked by successfully building the image, running the container and opening localhost:8080.
