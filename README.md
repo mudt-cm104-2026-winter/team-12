@@ -6,6 +6,18 @@ Room Booking is a web application designed to help students and teams manage roo
 
 ## How to run it
 
+### With Docker
+
+    docker run -d --name things -p 8080:8000 <user>/team-12:v1
+
+Then open http://localhost:8080. Or build it yourself: `docker build -t things:dev .`
+
+Stop and remove it with `docker rm -f things`.
+
+Why the app runs in a container, and what each line of the `Dockerfile` does: see [docs/container.md](docs/container.md).
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
 ```bash
@@ -51,3 +63,4 @@ No real names: this repository is public. -->
 - 2026-11-26: ChatGPT, used to assist with implementing the booking deletion feature and updating project documentation. The feature was verified locally by adding and deleting room bookings.
 - 2026-12-10: teolfen, ChatGPT, used for drafting Stage 2 issues and organizing tasks, checked against the assessment instructions and GitHub.
 - 2026-12-10: teolfen, ChatGPT, used for creating the Dockerfile, checked by successfully building the image, running the container and opening localhost:8080.
+- 2026-12-10: antipacekelvin, Claude, used for drafting docs/container.md and the Docker part of "How to run it", checked by comparing every explanation with our Dockerfile and running the docker run command from the README.
