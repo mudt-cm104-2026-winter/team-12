@@ -1,0 +1,26 @@
+# Git and project records
+.git
+.gitignore
+
+# Virtual environments and Python cache
+.venv
+venv
+__pycache__
+*.pyc
+
+# Secrets: never include in the image
+.env
+*.pem
+*.key
+
+# Editor and OS files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Docs not needed at runtime
+docs
+README.md
+CHANGELOG.md
+LICENSE
