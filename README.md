@@ -51,3 +51,4 @@ No real names: this repository is public. -->
 - 2026-11-26: ChatGPT, used to assist with implementing the booking deletion feature and updating project documentation. The feature was verified locally by adding and deleting room bookings.
 - 2026-12-10: teolfen, ChatGPT, used for drafting Stage 2 issues and organizing tasks, checked against the assessment instructions and GitHub.
 - 2026-12-10: teolfen, ChatGPT, used for creating the Dockerfile, checked by successfully building the image, running the container and opening localhost:8080.
+- 2026-12-15: teolfen, ChatGPT, used to assist with Docker Compose configuration, PostgreSQL integration and persistent storage testing. Verified locally by creating a room booking, restarting and recreating containers, and confirming that the booking remained available.

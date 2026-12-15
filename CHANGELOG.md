@@ -7,7 +7,7 @@ Example:
 -->
 
 ## Unreleased
-
+- Add Docker Compose with PostgreSQL and persistent storage (PR pending)
 - Add booking deletion feature (#28)
 - Fix add_entry parameters and add type hints (#26)
 - Rename example fields to room booking fields (#25)
