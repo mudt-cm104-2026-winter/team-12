@@ -7,6 +7,7 @@ Example:
 -->
 
 ## Unreleased
+- Add docs/operations.md and docs/architecture.md, show the Docker way first in README.md
 - Add Docker Compose with PostgreSQL and persistent storage (#41)
 - Add booking deletion feature (#28)
 - Fix add_entry parameters and add type hints (#26)
