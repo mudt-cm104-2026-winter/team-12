@@ -1,6 +1,7 @@
 services:
   app:
     build: .
+    image: 0rohan/team-12:stage-2
     depends_on:
       - db
     restart: on-failure
